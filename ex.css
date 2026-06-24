@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #314e6c;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.app {
+    background: #0b2a4a;
+    padding: 25px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 800px;
+    color: rgb(247, 246, 246);
+}
+
+.title {
+    text-align: center;
+    font-size: 32px;
+}
+
+.subtitle {
+    text-align: center;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+.expense--container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    flex: 1;
+    background: #136358;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.balance {
+    border-left: 4px solid #0263ff;
+}
+
+.income {
+    border-left: 4px solid #22c55e;
+}
+
+.expense {
+    border-left: 4px solid #ef4444;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+.transaction {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+}
+
+.transaction:hover {
+    background: #2563eb;
+}
+
+.history-title {
+    margin: 20px 0 10px;
+}
+
+#history {
+    list-style: none;
+}
+
+#history li {
+    background: #133a63;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.plus {
+    border-left: 4px solid #22c55e;
+}
+
+.minus {
+    border-left: 4px solid #ef4444;
+}
+
+@media (max-width: 600px) {
+    .expense--container {
+        flex-direction: column;
+    }
+}
